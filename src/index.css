@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  /* ใช้ฟอนต์ Kanit เพื่อความทันสมัยและอ่านง่าย */
+  font-family: 'Kanit', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* สีพื้นหลังเป็นสีครีมอ่อน (Off-White) เพื่อให้ตัดกับสีเขียวทองได้นุ่มนวล */
+  background-color: #fcfbf7;
+  color: #2d3436;
+}
+
+/* ปรับแต่ง Scrollbar ให้ดูหรูหราเข้ากับธีม */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #004d40; /* สีเขียวเข้มของร้าน */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37; /* เปลี่ยนเป็นสีทองเมื่อ hover */
+}
+
+code {
+  font-family: 'Prompt', source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* กำหนด Global Class สำหรับสีทองและเขียว */
+.text-gold {
+  color: #d4af37;
+}
+
+.bg-green-dark {
+  background-color: #004d40;
+}
+
+/* ปรับสไตล์ปุ่มมาตรฐานให้มีความมนและดูทันสมัย */
+button {
+  font-family: 'Kanit', sans-serif;
+  transition: all 0.3s ease;
+}
